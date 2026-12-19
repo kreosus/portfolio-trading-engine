@@ -1,6 +1,6 @@
 # Paper trading (paper-btc-2026-09-26)
 
-Updated 2026-12-18T09:59+00:00 UTC. Market data through 2026-12-18 00:00:00+00:00 UTC.
+Updated 2026-12-19T09:35+00:00 UTC. Market data through 2026-12-19 00:00:00+00:00 UTC.
 Live risk rules, $10,000 per sub-bot, BTCUSDT perpetual, same engine as the backtests.
 
 **Provisional:** funding since 2026-12-01 08:00:00+00:00 is estimated from the premium index until Binance publishes the monthly file. Numbers after that date can still change.
@@ -8,7 +8,7 @@ Live risk rules, $10,000 per sub-bot, BTCUSDT perpetual, same engine as the back
 | Entry | Scoring since | Closed trades | Open | Return | Profit factor | Max DD | Avg R | Halted |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | trend_pullback_4h | 2026-09-26 | 7 | 0 | -2.21% | 0.04 | 2.9% | -0.64 | no |
-| funding_momentum_1h | 2026-09-26 | 10 | 1 | -2.65% | 0.33 | 3.6% | -0.58 | no |
+| funding_momentum_1h | 2026-09-26 | 10 | 1 | -2.36% | 0.38 | 3.8% | -0.53 | no |
 | vol_breakout_4h | 2026-09-26 | 1 | 0 | -0.17% | 0.00 | 0.7% | -0.34 | no |
 
 Review date: 2027-03-26. Criteria: see `paper/PAPER.json` in the main branch.
