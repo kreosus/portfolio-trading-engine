@@ -1,7 +1,7 @@
 {
   "registry": "paper-btc-2026-09-26",
-  "updated_at": "2026-12-21T11:06+00:00",
-  "data_through": "2026-12-21 00:00:00+00:00",
+  "updated_at": "2026-12-22T10:41+00:00",
+  "data_through": "2026-12-22 00:00:00+00:00",
   "funding_estimated_since": "2026-12-01 08:00:00+00:00",
   "coverage": {
     "BTCUSDT": {
@@ -20,11 +20,11 @@
       "timeframe": "4h",
       "scoring_start": "2026-09-26",
       "closed_trades": 7,
-      "open_positions": 0,
-      "return": -0.022136993188610177,
-      "profit_factor": 0.04140891215896619,
-      "max_drawdown": 0.02896955200996587,
-      "avg_r": -0.6380965004013337,
+      "open_positions": 1,
+      "return": -0.02091357266284888,
+      "profit_factor": 0.09438629723943316,
+      "max_drawdown": 0.03008105277999773,
+      "avg_r": -0.5270565257806739,
       "halted_at": null
     },
     {
@@ -32,12 +32,12 @@
       "sub_bot": "funding_momentum",
       "timeframe": "1h",
       "scoring_start": "2026-09-26",
-      "closed_trades": 10,
-      "open_positions": 1,
-      "return": -0.021307060887993945,
-      "profit_factor": 0.44342431185264947,
+      "closed_trades": 11,
+      "open_positions": 0,
+      "return": -0.02510698991545013,
+      "profit_factor": 0.34505085531076285,
       "max_drawdown": 0.03810806317749471,
-      "avg_r": -0.48295245477775245,
+      "avg_r": -0.5538176102190097,
       "halted_at": null
     },
     {
