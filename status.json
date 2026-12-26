@@ -1,7 +1,7 @@
 {
   "registry": "paper-btc-2026-09-26",
-  "updated_at": "2026-12-25T11:00+00:00",
-  "data_through": "2026-12-25 00:00:00+00:00",
+  "updated_at": "2026-12-26T10:32+00:00",
+  "data_through": "2026-12-26 00:00:00+00:00",
   "funding_estimated_since": "2026-12-01 08:00:00+00:00",
   "coverage": {
     "BTCUSDT": {
@@ -34,10 +34,10 @@
       "scoring_start": "2026-09-26",
       "closed_trades": 11,
       "open_positions": 1,
-      "return": -0.019612698104330972,
-      "profit_factor": 0.48837674720316315,
+      "return": -0.016756024462620145,
+      "profit_factor": 0.5628968694717159,
       "max_drawdown": 0.03810806317749471,
-      "avg_r": -0.4137363173372801,
+      "avg_r": -0.3648989301888008,
       "halted_at": null
     },
     {
